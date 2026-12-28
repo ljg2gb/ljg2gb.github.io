@@ -19,6 +19,9 @@ markup. Run `pnpm lint:fix` to apply canonical classes in JSX, then run
 
 ## Pull requests
 
+Use flat, hyphenated branch names without slashes for new PRs, such as
+`design-system-link-and-section`.
+
 Before every push to a new or existing PR, verify the changes locally.
 
 - Run `pnpm lint:fix` and `pnpm lint`. Check JSX, HTML, and CSS files with

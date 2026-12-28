@@ -1,4 +1,4 @@
-import CommonLitLink from "@/CommonLitLink";
+import Link from "@/design_system/Link";
 import ProfileLinks from "@/ProfileLinks";
 
 const skills = ["Ruby on Rails", "React", "TypeScript", "JavaScript", "PostgreSQL"];
@@ -24,7 +24,9 @@ export default function Profile() {
         <div className="mb-7.5 max-w-[46ch] space-y-5 text-[1.05rem]">
           <p>
             I'm one of the technical leads on the core product at{" "}
-            <strong><CommonLitLink /></strong>, a nonprofit whose free
+            <strong>
+              <Link href="https://www.commonlit.org">CommonLit</Link>
+            </strong>, a nonprofit whose free
             English language arts (ELA) platform reaches{" "}
             <strong>90% of U.S. public schools</strong> with a full,
             Common&nbsp;Core–aligned curriculum. As the anchor engineer on
