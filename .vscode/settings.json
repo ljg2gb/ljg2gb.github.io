@@ -1,0 +1,8 @@
+{
+  "javascript.preferences.importModuleSpecifier": "non-relative",
+  "[javascriptreact]": {
+    "editor.codeActionsOnSave": {
+      "source.fixAll.eslint": "always"
+    }
+  }
+}
