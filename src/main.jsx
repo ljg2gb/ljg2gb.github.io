@@ -1,9 +1,4 @@
-import { createRoot, hydrateRoot } from "react-dom/client";
 import App from "@/App";
+import mountPage from "@/mountPage";
 
-const root = document.getElementById("root");
-if (root.hasChildNodes()) {
-  hydrateRoot(root, <App />);
-} else {
-  createRoot(root).render(<App />);
-}
+mountPage(<App />);

@@ -1,5 +1,5 @@
 import Profile from "@/Profile";
-import Section from "@/design_system/Section";
+import Section from "@/components/Section";
 import Timeline from "@/Timeline";
 
 export default function App() {

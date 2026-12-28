@@ -20,6 +20,7 @@ jobs:
           node-version: 24
       - run: npm install --global pnpm@12.9.1
       - run: pnpm install --frozen-lockfile
+      - run: pnpm exec playwright install --with-deps --only-shell chromium
       - run: pnpm build
       - uses: actions/upload-pages-artifact@v4
         if: github.ref == 'refs/heads/main' && github.event_name != 'pull_request'

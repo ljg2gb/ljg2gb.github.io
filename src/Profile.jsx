@@ -1,4 +1,4 @@
-import Link from "@/design_system/Link";
+import Link from "@/components/Link";
 import ProfileLinks from "@/ProfileLinks";
 
 const skills = ["Ruby on Rails", "React", "TypeScript", "JavaScript", "PostgreSQL"];
