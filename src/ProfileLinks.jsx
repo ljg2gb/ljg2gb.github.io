@@ -1,3 +1,5 @@
+import Link from "@/design_system/Link";
+
 const profiles = [
   {
     name: "GitHub",
@@ -16,16 +18,13 @@ export default function ProfileLinks() {
     <ul className="flex flex-wrap gap-3">
       {profiles.map(({ name, href, path }) => (
         <li key={name}>
-          <a
-            href={href}
-            className="inline-flex items-center gap-2 rounded-full border border-line px-4 py-2.25 text-[0.92rem] hover:border-clay hover:text-rust motion-safe:transition-[border-color,transform] motion-safe:hover:-translate-y-px"
-          >
+          <Link href={href} variant="pill">
             <svg className="size-4.25" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
               <path d={path} />
             </svg>
 
             {name}
-          </a>
+          </Link>
         </li>
       ))}
     </ul>

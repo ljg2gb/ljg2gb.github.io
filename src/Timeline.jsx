@@ -1,7 +1,12 @@
-import CommonLitLink from "@/CommonLitLink";
+import Link from "@/design_system/Link";
 
 const experience = [
-  { title: "Senior Software Engineer", org: <CommonLitLink />, dates: "2025 – Present", current: true },
+  {
+    title: "Senior Software Engineer",
+    org: <Link href="https://www.commonlit.org">CommonLit</Link>,
+    dates: "2025 – Present",
+    current: true,
+  },
   { title: "Software Engineer", org: "CommonLit", dates: "2023 – 2025" },
   { title: "Junior Software Engineer", org: "CommonLit", dates: "2021 – 2023" },
   { title: "Software Engineer", org: "Agile Onboarding", dates: "2020 – 2021" },
