@@ -18,11 +18,12 @@ export default function ProfileLinks() {
         <li key={name}>
           <a
             href={href}
-            className="inline-flex items-center gap-2 rounded-full border border-line px-4 py-[9px] text-[0.92rem] hover:border-clay hover:text-rust motion-safe:transition-[border-color,transform] motion-safe:hover:-translate-y-px"
+            className="inline-flex items-center gap-2 rounded-full border border-line px-4 py-2.25 text-[0.92rem] hover:border-clay hover:text-rust motion-safe:transition-[border-color,transform] motion-safe:hover:-translate-y-px"
           >
-            <svg className="size-[17px]" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+            <svg className="size-4.25" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
               <path d={path} />
             </svg>
+
             {name}
           </a>
         </li>

@@ -1,7 +1,7 @@
 import { readFile, writeFile } from "node:fs/promises";
 import { createElement } from "react";
 import { renderToString } from "react-dom/server";
-import App from "../.ssr/App.js";
+import App from "#ssr/App.js";
 
 const html = await readFile("dist/index.html", "utf8");
 const root = '<div id="root"></div>';
