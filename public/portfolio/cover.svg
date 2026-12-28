@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1056 816" fill="none">
+  <defs>
+    <pattern id="hatch" patternUnits="userSpaceOnUse" width="3" height="3">
+      <path d="M0 3 3 0" stroke="#292720" stroke-width=".7"/>
+    </pattern>
+    <pattern id="shade" patternUnits="userSpaceOnUse" width="4" height="4">
+      <path d="M1 0v4" stroke="#292720" stroke-width=".75"/>
+    </pattern>
+    <!-- Each tread rises 16 units and recedes 24 units in the oblique projection. -->
+    <g id="step" stroke="#302d27" stroke-width="1.1" stroke-linejoin="round">
+      <path d="M0 0v-16l150 67.5v16Z" fill="#d9c9b0"/>
+      <path d="M0 0v-16l150 67.5v16Z" fill="url(#shade)"/>
+      <path d="M0-16 24-26.8 174 40.7 150 51.5Z" fill="#fbf8f1"/>
+    </g>
+    <g id="flight">
+      <use href="#step" x="144" y="-160.8"/>
+      <use href="#step" x="120" y="-134"/>
+      <use href="#step" x="96" y="-107.2"/>
+      <use href="#step" x="72" y="-80.4"/>
+      <use href="#step" x="48" y="-53.6"/>
+      <use href="#step" x="24" y="-26.8"/>
+      <use href="#step"/>
+    </g>
+  </defs>
+  <!-- Construction lines -->
+  <g stroke="#96836a" stroke-width=".65">
+    <path d="M0 334H1056M274 719 1056 367.1M354 748 1056 432.1M436 549V816M586 455V816M772 58V816M922 0V816M330 598.3 814 816M0 745H1056"/>
+    <path d="M302 816 1056 476.7M710 816 1056 660.3M246 738 1056 373.5" stroke-dasharray="8 5"/>
+  </g>
+  <circle cx="807" cy="272" r="166" fill="#c76039"/>
+  <g stroke="#39352f" stroke-width=".7">
+    <path d="M807 66V469M613 272H1056M795 106h24M641 261v22"/>
+    <path d="M546 372.5 1056 143M567 363.05V620M772 270.8 1056 143M436 422 1056 143" stroke-dasharray="6 5"/>
+  </g>
+  <g stroke="#302d27" stroke-width="1.1" stroke-linejoin="round">
+    <!-- Landing and upright walls -->
+    <path d="M772 270.8 1084 130.4 1234 197.9 922 338.3Z" fill="#fbf8f1"/>
+    <path d="M772 270.8 922 338.3V816H772Z" fill="#39352f"/>
+    <path d="M842 239.3V87.3L996 18v152Z" fill="#fbf8f1"/>
+    <path d="M842 87.3 876 102.6 1030 33.3 996 18Z" fill="#fffdf6"/>
+    <path d="M842 87.3 876 102.6V254.6L842 239.3Z" fill="#d9c9b0"/>
+    <path d="M842 87.3 876 102.6V254.6L842 239.3Z" fill="url(#hatch)"/>
+    <path d="M876 102.6 1030 33.3V185.3L876 254.6Z" fill="#eee3d1"/>
+    <path d="M876 254.6 1030 185.3 1166 246.5 1012 315.8Z" fill="#cbc3b4"/>
+    <!-- Raised plinth -->
+    <path d="M436 646 586 713.5V840H436Z" fill="#ded2be"/>
+    <path d="M436 646 586 713.5V840H436Z" fill="url(#shade)"/>
+    <path d="M586 713.5 922 338.3 1120 249.2V860H586Z" fill="#bd552f"/>
+    <path d="M586 713.5v-16l24-10.8v-16l24-10.8v-16l24-10.8v-16l24-10.8v-16l24-10.8v-16l24-10.8v-16l24-10.8v-16l24-10.8v-16l24-10.8v-16l24-10.8v-16l24-10.8v-16l24-10.8v-16l24-10.8v-16l24-10.8" fill="#bd552f" stroke="none"/>
+    <use href="#flight" x="604" y="458.4"/>
+    <use href="#flight" x="436" y="646"/>
+    <!-- Arched opening -->
+    <g transform="matrix(1 -.45 0 1 795 678)">
+      <path d="M0 295V0a102 102 0 0 1 204 0v295Z" fill="#302d27"/>
+      <path d="M204 295V0a102 102 0 0 0-169-77A102 102 0 0 1 144-54v349Z" fill="#dccbb3"/>
+      <path d="M204 295V0a102 102 0 0 0-169-77A102 102 0 0 1 144-54v349Z" fill="url(#hatch)"/>
+    </g>
+  </g>
+</svg>

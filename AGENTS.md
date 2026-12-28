@@ -2,6 +2,9 @@
 
 ## Imports
 
+Keep reusable components in `components/` folders. Use `src/components/` for
+shared components and `src/portfolio/components/` for portfolio components.
+
 Use `@/` for imports from `src/` and `#ssr/` for the generated server bundle
 in Node scripts. Avoid relative imports.
 

@@ -4,21 +4,37 @@ The homepage uses React, Tailwind CSS, and Vite. Use Node 24 or newer and pnpm 1
 
 ```sh
 pnpm install --frozen-lockfile
+pnpm exec playwright install --only-shell chromium
 pnpm dev
 ```
 
 Open the URL Vite prints. Edit the page layout in `src/App.jsx`, the bio and
 skills in `src/Profile.jsx`, and experience and education in `src/Timeline.jsx`.
-The theme lives in `src/index.css`. The blank page at `/portfolio/` lives in
-`public/portfolio/index.html` and has no link from the homepage.
+The shared theme lives in `src/index.css`.
 
 Run `pnpm lint` to check Tailwind classes in JSX or `pnpm lint:fix` to apply
 the suggested changes. With the ESLint extension enabled, VS Code applies
 these fixes when you save a JSX file.
 
 Run `pnpm build` followed by `pnpm preview` to check the production site.
-The build renders the homepage into `dist/index.html` so the text and links
-are available even with JavaScript disabled.
+The build prerenders both pages into `dist/index.html` and
+`dist/portfolio/index.html` so they work with JavaScript disabled.
+
+## Architecture portfolio
+
+Open `/portfolio/` directly. The homepage has no link to the portfolio.
+Add each composition to `src/portfolio/pages/`, then add it inside its own
+`<Page>` in `src/portfolio/Portfolio.jsx`. The order there determines the
+viewer and PDF page order.
+
+Each sheet is 11 × 8.5 inches. The viewer scales the entire sheet to fit the
+screen. Keep page layouts independent of viewport size and use
+`src/portfolio/portfolio.css` for styles shared by screen and print.
+
+**Download PDF** generates a fresh copy in development. The production build
+uses Playwright's Chromium to write `dist/portfolio/lydia-gregory-portfolio.pdf`.
+The export checks for missing images, failed fonts, page overflow, and the
+30 MB file limit. Review the PDF after layout changes.
 
 ## GitHub Pages
 
