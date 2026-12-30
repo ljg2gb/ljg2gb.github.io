@@ -37,7 +37,7 @@ export default function Portraits() {
         <Portrait
           file="beach"
           alt="Pencil profile of a reclining face with eyes closed"
-          x={92} y={96} width={1008} height={732}
+          x={204} y={96} width={896} height={774}
         />
       </div>
 
