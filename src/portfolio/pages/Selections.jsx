@@ -123,8 +123,17 @@ export function MatterSpreads() {
         x={36} y={60} width={696} height={348}
       />
 
-      <Caption title={catalog} medium="Adobe InDesign" location="Charlottesville" year="2018" x={756} y={295} width={216} align="right">
-        The locations spread pairs each artist with a site on UVA Grounds or the Downtown Mall in Charlottesville.
+      <Caption title={catalog} medium="Adobe InDesign" location="Charlottesville" year="2018" x={756} y={237} width={216} align="right">
+        The map above, featured in the opening pages of the{" "}
+        <a
+          className="underline underline-offset-2"
+          href="https://www.lulu.com/shop/art-in-odd-places/matter-charlottesville-2018/ebook/product-24195057.html?page=1&pageSize=4"
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          catalog
+        </a>, shows where each artist’s work appeared on UVA Grounds and Charlottesville’s Downtown Mall.
+        Selected spreads below include the table of contents and three of the 26 projects included in the event.
       </Caption>
 
       <Artwork file="contents.jpg" alt="Catalog contents spread" x={36} y={422} width={216} height={154} />
