@@ -8,12 +8,12 @@ importers:
 
   .:
     dependencies:
-      '@fontsource-variable/inter':
+      '@fontsource-variable/eb-garamond':
         specifier: 6.0.1
         version: 6.0.1
-      '@fontsource-variable/source-serif-4':
-        specifier: 6.0.1
-        version: 6.0.1
+      '@fontsource-variable/jost':
+        specifier: 6.0.0
+        version: 6.0.0
       react:
         specifier: 19.3.1
         version: 19.3.1
@@ -85,11 +85,11 @@ packages:
     resolution: {integrity: sha512-IkO+/KEUvwbVpiURZg+P7zF74z5Jxe0UgJxVni+RtoHQ6IZieXaO02kmadomap/q+l6bc/jdPGGqTjhuZnuz1Q==}
     engines: {node: ^20.19.0 || ^22.13.0 || >=24}
 
-  '@fontsource-variable/inter@6.0.1':
-    resolution: {integrity: sha512-VFakf7imBMTVCdtuReS2pq/Bg7oD+aN6iEl50LgA9Xtw8+IiI94JDRfTNhzbtSrOB5a30GddSB0xLOxqvaa8Hw==}
+  '@fontsource-variable/eb-garamond@6.0.1':
+    resolution: {integrity: sha512-jmKEWk932tM52jyWAQGac0qsMrv6vAqNKAbPYi9N3gTGbd7u63MzBMzx6xrwiL9z6SFrjML23rdnxY0rbHggxA==}
 
-  '@fontsource-variable/source-serif-4@6.0.1':
-    resolution: {integrity: sha512-+LXvXcLgNWzHAucVg1A5Xf8v0Spq46JuVbHgyUxX6nisf1rdz2oFjdLKznTJWewmmV8D8qF6Hf+mAJVNA7b4eQ==}
+  '@fontsource-variable/jost@6.0.0':
+    resolution: {integrity: sha512-YdvuoEE44E4WqpBJLtZCbcEuMQ1PHftI76tzY76wPbkkFGpRAJnnR7C5I2gDHID9ish2T5kyonlq8JgoT5vq6A==}
 
   '@humanfs/core@0.19.2':
     resolution: {integrity: sha512-UhXNm+CFMWcbChXywFwkmhqjs3PRCmcSa/hfBgLIb7oQ5HNb1wS0icWsGtSAUNgefHeI+eBrA8I1fxmbHsGdvA==}
@@ -948,9 +948,9 @@ snapshots:
       '@eslint/core': 1.2.1
       levn: 0.4.1
 
-  '@fontsource-variable/inter@6.0.1': {}
+  '@fontsource-variable/eb-garamond@6.0.1': {}
 
-  '@fontsource-variable/source-serif-4@6.0.1': {}
+  '@fontsource-variable/jost@6.0.0': {}
 
   '@humanfs/core@0.19.2':
     dependencies:

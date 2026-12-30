@@ -1,21 +1,40 @@
 @font-face {
-  font-family: Inter;
-  src: url("@fontsource-variable/inter/files/inter-latin-wght-normal.woff2") format("woff2");
+  font-family: Jost;
+  src: url("@fontsource-variable/jost/files/jost-latin-wght-normal.woff2") format("woff2");
   font-weight: 100 900;
   font-display: swap;
 }
 
 @font-face {
-  font-family: "Source Serif 4";
-  src: url("@fontsource-variable/source-serif-4/files/source-serif-4-latin-standard-normal.woff2") format("woff2");
-  font-weight: 200 900;
+  font-family: Jost;
+  src: url("@fontsource-variable/jost/files/jost-latin-wght-italic.woff2") format("woff2");
+  font-weight: 100 900;
+  font-style: italic;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "EB Garamond";
+  src: url("@fontsource-variable/eb-garamond/files/eb-garamond-latin-wght-normal.woff2") format("woff2");
+  font-weight: 400 800;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "EB Garamond";
+  src: url("@fontsource-variable/eb-garamond/files/eb-garamond-latin-wght-italic.woff2") format("woff2");
+  font-weight: 400 800;
+  font-style: italic;
   font-display: swap;
 }
 
 .pdf-viewer {
-  --page-width: 11in;
+  --page-width: 14in;
   --page-height: 8.5in;
-  font-family: Inter, sans-serif;
+  --portfolio-serif: "Adobe Garamond Pro", "EB Garamond", serif;
+  --portfolio-gold: #9f8e49;
+  --portfolio-gray: #8a8988;
+  font-family: "Futura PT", Jost, sans-serif;
 }
 
 .portfolio-page {
@@ -23,36 +42,82 @@
   width: var(--page-width);
   height: var(--page-height);
   background: white;
-  color: #282720;
+  color: var(--portfolio-gold);
+  font-size: 12pt;
+  line-height: 1.2;
 }
 
 .portfolio-cover {
-  height: 100%;
-  padding: 0.7in;
-  display: flex;
-  flex-direction: column;
-  justify-content: space-between;
-  isolation: isolate;
-  background: #fbf8f1;
-}
-
-.portfolio-cover img {
   position: absolute;
-  inset: 0;
-  width: 100%;
-  height: 100%;
-  z-index: -1;
+  top: 56%;
+  width: 50%;
+  text-align: center;
 }
 
 .portfolio-cover h1 {
-  font: 410 71pt/0.98 "Source Serif 4", serif;
-  letter-spacing: -0.055em;
+  font-size: 42pt;
+  font-weight: 600;
+  text-transform: uppercase;
 }
 
-.portfolio-cover p {
-  margin-bottom: 0.15in;
-  font-size: 19pt;
-  letter-spacing: -0.035em;
+.portfolio-cover p,
+.portfolio-page h2 {
+  font: italic 26pt/1.2 var(--portfolio-serif);
+}
+
+.portfolio-contents {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  padding-top: 3.75in;
+}
+
+.portfolio-contents h2 {
+  text-align: right;
+  padding-right: 1.5in;
+}
+
+.portfolio-contents ol {
+  width: 3.25in;
+  font: 14pt/24pt var(--portfolio-serif);
+}
+
+.portfolio-contents a {
+  display: flex;
+  justify-content: space-between;
+  color: var(--portfolio-gray);
+}
+
+.portfolio-contents a:hover,
+.portfolio-contents a:focus-visible {
+  color: var(--portfolio-gold);
+}
+
+.portfolio-project {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  padding: 0.5in;
+}
+
+.project-number {
+  color: var(--portfolio-gray);
+  font-weight: 500;
+  margin-bottom: 0.2in;
+}
+
+.project-caption {
+  margin-top: auto;
+  max-width: 4in;
+}
+
+.project-caption h3 {
+  font-weight: 500;
+}
+
+.project-description {
+  margin-top: 1.2em;
+  font: italic 12pt/1.2 var(--portfolio-serif);
+  color: var(--portfolio-gray);
 }
 
 @media screen {
@@ -73,7 +138,7 @@
   }
 
   .viewer-title {
-    font: 550 22px/1.2 "Source Serif 4", serif;
+    font: 500 22px/1.2 var(--portfolio-serif);
     letter-spacing: -0.04em;
   }
 
@@ -172,7 +237,7 @@
 }
 
 @page {
-  size: 11in 8.5in;
+  size: 14in 8.5in;
   margin: 0;
 }
 
