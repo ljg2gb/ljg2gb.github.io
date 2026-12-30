@@ -14,13 +14,13 @@ export function FiveFold() {
 
       <div className="project-description absolute top-[490pt] left-[380pt] mt-0! w-[533pt]">
         <p>
-          I chiseled <em>Five Fold</em> from a block of poured plaster, intentionally giving it no top or bottom.
+          I chiseled Five Fold from a block of poured plaster, intentionally giving it no top or bottom.
           Originally displayed under studio lighting, the sculpture took on a new character when I hung it beside
           my window at home. Watching the shifting daylight reveal different planes and shadows became an unexpected
           pleasure.
         </p>
 
-        <p className="mt-4 font-bold not-italic">Which way would you hang it?</p>
+        <p className="mt-4 font-bold">Which way would you hang it?</p>
       </div>
     </>
   );

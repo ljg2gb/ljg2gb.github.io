@@ -101,7 +101,8 @@
 
 .portfolio-contents a:hover,
 .portfolio-contents a:focus-visible {
-  color: var(--portfolio-gold);
+  text-decoration: underline;
+  text-underline-offset: 0.15em;
 }
 
 .portfolio-project {
@@ -139,7 +140,7 @@
 
 .project-description {
   margin-top: 1.2em;
-  font: italic 12pt/1.2 var(--portfolio-serif);
+  font: 12pt/1.2 var(--portfolio-serif);
   color: var(--portfolio-gray);
 }
 
