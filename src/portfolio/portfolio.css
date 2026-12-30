@@ -48,14 +48,26 @@
 }
 
 .portfolio-cover {
-  position: absolute;
-  top: 56%;
-  width: 50%;
+  padding-top: 344pt;
   text-align: center;
+}
+
+.portfolio-cover img {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+}
+
+.portfolio-cover h1,
+.portfolio-cover p {
+  position: relative;
+  width: 50%;
 }
 
 .portfolio-cover h1 {
   font-size: 42pt;
+  letter-spacing: -0.025em;
   font-weight: 600;
   text-transform: uppercase;
 }

@@ -23,8 +23,10 @@ The build prerenders both pages into `dist/index.html` and
 ## Architecture portfolio
 
 Open `/portfolio/` directly. The homepage has no link to the portfolio.
-Edit `src/portfolio/pages/projects.js` to change the sections, captions, and
-page order. The viewer and PDF share the same contents and numbering.
+Edit `src/portfolio/pages/projects.js` to change the sections and page order.
+The 2019 layouts and captions live in `src/portfolio/pages/Selections.jsx`.
+Artwork positions use points on the 1008 × 612 pt sheet. The viewer and PDF
+share the same contents and numbering.
 The cover and contents precede the numbered project pages.
 
 Each sheet is 14 × 8.5 inches. The viewer scales the entire sheet to fit the
