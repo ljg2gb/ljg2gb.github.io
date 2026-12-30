@@ -1,30 +1,44 @@
 import Caption from "@/portfolio/components/Caption";
 
+// Crop coordinates are in pixels on the original 1200 × 1600 sketchbook photos.
+function Portrait({ file, alt, x, y, width, height }) {
+  return (
+    <div className="relative h-full overflow-hidden" style={{ aspectRatio: width / height }}>
+      <img
+        className="absolute max-w-none"
+        src={`/portfolio/portraits/${file}.jpg`}
+        alt={alt}
+        style={{
+          width: `${(1200 / width) * 100}%`,
+          left: `${(-x / width) * 100}%`,
+          top: `${(-y / height) * 100}%`,
+        }}
+      />
+    </div>
+  );
+}
+
 export default function Portraits() {
   return (
-    <figure className="my-auto">
-      <div className="grid grid-cols-[288pt_1fr] gap-7">
-        <img src="/portfolio/portraits/self-portrait.jpg" alt="Shaded self-portrait with a ribbon tied under the chin" />
+    <figure className="m-auto">
+      <div className="flex h-88 gap-8">
+        <Portrait
+          file="self-portrait-mirror"
+          alt="Mirror portrait drawn in a narrow rectangular frame"
+          x={104} y={62} width={1044} height={1458}
+        />
 
-        <div className="flex flex-col justify-between">
-          <div className="grid grid-cols-[9fr_9fr_9fr_16fr] gap-4">
-            <img src="/portfolio/portraits/self-portrait-bust.jpg" alt="Pencil self-portrait from the shoulders up" />
+        <Portrait
+          file="self-portrait-red"
+          alt="Self-portrait in red wash inside a circle"
+          x={110} y={390} width={926} height={900}
+        />
 
-            <img src="/portfolio/portraits/self-portrait-mirror.jpg" alt="Mirror portrait drawn in a narrow rectangular frame" />
-
-            <img src="/portfolio/portraits/self-portrait-red.jpg" alt="Self-portrait in red wash inside a circle" />
-
-            <img src="/portfolio/portraits/henry.jpg" alt="Henry’s eyes reflected in a rearview mirror" />
-          </div>
-
-          <div className="grid grid-cols-[9fr_9fr_16fr] gap-4">
-            <img src="/portfolio/portraits/beach.jpg" alt="Two profile sketches on a sketchbook page" />
-
-            <img src="/portfolio/portraits/chris.jpg" alt="Line drawing of Chris reclining" />
-
-            <img src="/portfolio/portraits/chris-sketches.jpg" alt="Quick sketches of Chris in several poses" />
-          </div>
-        </div>
+        <Portrait
+          file="beach"
+          alt="Pencil profile of a reclining face with eyes closed"
+          x={92} y={96} width={1008} height={732}
+        />
       </div>
 
       <figcaption className="mt-5">
