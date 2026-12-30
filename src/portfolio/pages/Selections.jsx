@@ -10,9 +10,18 @@ export function FiveFold() {
 
       <Artwork file="five-fold-right.jpg" alt="Overhead view of the intersecting triangular planes" x={664} y={124} width={249} height={339} />
 
-      <Caption title="Five Fold" medium="Plaster" year="2018" x={794} y={490} width={119} align="right">
-        Chiseled from a block of poured plaster.
-      </Caption>
+      <Caption title="Five Fold" medium="Plaster" year="2018" x={95} y={490} width={249} />
+
+      <div className="project-description absolute top-[490pt] left-[380pt] mt-0! w-[533pt]">
+        <p>
+          I chiseled <em>Five Fold</em> from a block of poured plaster, intentionally giving it no top or bottom.
+          Originally displayed under studio lighting, the sculpture took on a new character when I hung it beside
+          my window at home. Watching the shifting daylight reveal different planes and shadows became an unexpected
+          pleasure.
+        </p>
+
+        <p className="mt-4 font-bold not-italic">Which way would you hang it?</p>
+      </div>
     </>
   );
 }

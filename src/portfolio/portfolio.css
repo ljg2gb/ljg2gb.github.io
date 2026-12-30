@@ -33,7 +33,7 @@
   --page-height: 8.5in;
   --portfolio-serif: "Adobe Garamond Pro", "EB Garamond", serif;
   --portfolio-gold: #9f8e49;
-  --portfolio-gray: #8a8988;
+  --portfolio-gray: #575654;
   font-family: "Futura PT", Jost, sans-serif;
 }
 
@@ -121,7 +121,7 @@
   position: absolute;
   inset: 123.5pt 189.25pt;
   overflow: hidden;
-  border: 1px solid var(--portfolio-gray);
+  border: 1px solid #8a8988;
 }
 
 .clay-frame img {
