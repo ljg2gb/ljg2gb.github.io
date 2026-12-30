@@ -52,7 +52,12 @@ export function Clay() {
         />
       </div>
 
-      <Caption title="Untitled" medium="Pit-fired clay" year="2018" x={396} y={510} width={216} align="center" />
+      <Caption title="Untitled" medium="Pit-fired clay" year="2018" x={189.25} y={510} width={175} />
+
+      <p className="project-description absolute top-170 left-132 mt-0! w-[422.75pt]">
+        Some see a canoe, others a boomerang or the suggestion of a feminine form. I’m drawn to the way
+        such a simple shape leaves room for so many interpretations.
+      </p>
     </>
   );
 }
