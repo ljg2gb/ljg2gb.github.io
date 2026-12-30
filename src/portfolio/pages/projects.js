@@ -1,5 +1,7 @@
 import DomesticSpaces from "@/portfolio/pages/DomesticSpaces";
+import { Assembly, JointStudies } from "@/portfolio/pages/HoneycombForest";
 import Portraits from "@/portfolio/pages/Portraits";
+import Rooftop from "@/portfolio/pages/Rooftop";
 import { Bronze, Clay, Film, FiveFold, MatterCover, MatterSpreads, Multiples, Posters } from "@/portfolio/pages/Selections";
 
 export default [
@@ -13,10 +15,7 @@ export default [
   },
   {
     section: "Drawing & Painting",
-    pages: [
-      { layout: Portraits },
-      { title: "Rooftop", medium: "Watercolor" },
-    ],
+    pages: [{ layout: Portraits }, { layout: Rooftop }],
   },
   {
     section: "Art in Odd Places",
@@ -34,8 +33,8 @@ export default [
   {
     section: "Honeycomb Forest",
     pages: [
-      { title: "Joint Studies", medium: "Recycled cardboard", caption: "Undergraduate architecture studio, group project." },
-      { title: "Assembly and Installation", medium: "Recycled cardboard", caption: "Undergraduate architecture studio, group project." },
+      { layout: JointStudies, showHeading: true },
+      { layout: Assembly, showHeading: true },
     ],
   },
   {
