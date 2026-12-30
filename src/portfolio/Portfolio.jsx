@@ -20,7 +20,7 @@ export default function Portfolio() {
       </Page>
 
       <Page>
-        <Contents pages={pages} onSelect={(number) => setCurrent(number + 1)} />
+        <Contents projects={projects} onSelect={(number) => setCurrent(number + 1)} />
       </Page>
 
       {pages.map((page, index) => (
