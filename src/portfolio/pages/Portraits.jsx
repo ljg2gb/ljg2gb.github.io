@@ -60,7 +60,7 @@ export default function Portraits() {
       </div>
 
       <figcaption className="mt-5">
-        <Caption title="Portrait Studies" medium="Drawing" />
+        <Caption title="Portrait Studies" medium="Drawing" location="Seattle, WA" />
       </figcaption>
     </figure>
   );

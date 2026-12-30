@@ -12,7 +12,7 @@ export default function Project({ page, number }) {
       {Layout ? (
         <Layout />
       ) : (
-        <Caption title={page.title} medium={page.medium} year={page.year}>
+        <Caption title={page.title} medium={page.medium} location={page.location} year={page.year}>
           {page.caption}
         </Caption>
       )}

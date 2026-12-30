@@ -4,6 +4,8 @@ import Portraits from "@/portfolio/pages/Portraits";
 import Rooftop from "@/portfolio/pages/Rooftop";
 import { Bronze, Clay, Film, FiveFold, MatterCover, MatterSpreads, Multiples, Posters } from "@/portfolio/pages/Selections";
 
+const commonLitLocation = "Washington, DC / Seattle, WA";
+
 export default [
   {
     section: "Sculpture",
@@ -24,10 +26,10 @@ export default [
   {
     section: "CommonLit",
     pages: [
-      { title: "Read Aloud for Assessments", medium: "Interaction flow" },
-      { title: "Read Aloud for Assessments", medium: "Interface studies" },
-      { title: "Assessment Redesign", medium: "Data model" },
-      { title: "Assessment Redesign", medium: "Interface studies" },
+      { title: "Read Aloud for Assessments", medium: "Interaction flow", location: commonLitLocation },
+      { title: "Read Aloud for Assessments", medium: "Interface studies", location: commonLitLocation },
+      { title: "Assessment Redesign", medium: "Data model", location: commonLitLocation },
+      { title: "Assessment Redesign", medium: "Interface studies", location: commonLitLocation },
     ],
   },
   {

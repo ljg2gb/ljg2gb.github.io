@@ -33,7 +33,7 @@
   --page-height: 8.5in;
   --portfolio-serif: "Adobe Garamond Pro", "EB Garamond", serif;
   --portfolio-gold: #9f8e49;
-  --portfolio-gray: #8a8988;
+  --portfolio-gray: #575654;
   font-family: "Futura PT", Jost, sans-serif;
 }
 
@@ -101,7 +101,8 @@
 
 .portfolio-contents a:hover,
 .portfolio-contents a:focus-visible {
-  color: var(--portfolio-gold);
+  text-decoration: underline;
+  text-underline-offset: 0.15em;
 }
 
 .portfolio-project {
@@ -121,7 +122,7 @@
   position: absolute;
   inset: 123.5pt 189.25pt;
   overflow: hidden;
-  border: 1px solid var(--portfolio-gray);
+  border: 1px solid #8a8988;
 }
 
 .clay-frame img {
@@ -139,7 +140,7 @@
 
 .project-description {
   margin-top: 1.2em;
-  font: italic 12pt/1.2 var(--portfolio-serif);
+  font: 12pt/1.2 var(--portfolio-serif);
   color: var(--portfolio-gray);
 }
 
