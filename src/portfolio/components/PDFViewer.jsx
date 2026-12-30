@@ -1,10 +1,9 @@
 import { Children, useEffect, useRef, useState } from "react";
 import DownloadPDF from "@/portfolio/components/DownloadPDF";
 
-export default function PDFViewer({ children }) {
+export default function PDFViewer({ children, current, setCurrent }) {
   const pages = Children.toArray(children);
   const viewport = useRef(null);
-  const [current, setCurrent] = useState(0);
   const [fit, setFit] = useState(null);
   const [zoom, setZoom] = useState(null);
   const scale = zoom ?? fit ?? 1;
@@ -30,7 +29,7 @@ export default function PDFViewer({ children }) {
     }
     window.addEventListener("keydown", onKeyDown);
     return () => window.removeEventListener("keydown", onKeyDown);
-  }, [pages.length]);
+  }, [pages.length, setCurrent]);
 
   useEffect(() => {
     viewport.current.scrollTo(0, 0);

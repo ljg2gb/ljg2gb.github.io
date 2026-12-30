@@ -23,11 +23,11 @@ The build prerenders both pages into `dist/index.html` and
 ## Architecture portfolio
 
 Open `/portfolio/` directly. The homepage has no link to the portfolio.
-Add each composition to `src/portfolio/pages/`, then add it inside its own
-`<Page>` in `src/portfolio/Portfolio.jsx`. The order there determines the
-viewer and PDF page order.
+Edit `src/portfolio/pages/projects.js` to change the sections, captions, and
+page order. The viewer and PDF share the same contents and numbering.
+The cover and contents precede the numbered project pages.
 
-Each sheet is 11 × 8.5 inches. The viewer scales the entire sheet to fit the
+Each sheet is 14 × 8.5 inches. The viewer scales the entire sheet to fit the
 screen. Keep page layouts independent of viewport size and use
 `src/portfolio/portfolio.css` for styles shared by screen and print.
 

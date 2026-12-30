@@ -1,15 +1,9 @@
 export default function Cover() {
   return (
     <header className="portfolio-cover">
-      <img src="/portfolio/cover.svg" alt="" />
+      <h1>Lydia Gregory</h1>
 
-      <h1>
-        Architecture
-        <br />
-        Portfolio
-      </h1>
-
-      <p>Lydia Gregory</p>
+      <p>Portfolio</p>
     </header>
   );
 }
