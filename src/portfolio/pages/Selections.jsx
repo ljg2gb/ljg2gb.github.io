@@ -34,7 +34,14 @@ export function Bronze() {
 export function Clay() {
   return (
     <>
-      <Artwork file="clay.jpg" alt="A dark, three-pointed clay sculpture and its shadow against a white wall" x={186} y={120.5} width={636} height={371} />
+      {/* Hide the heavy border embedded in the original photo. */}
+      <div className="clay-frame">
+        <Artwork
+          file="clay.jpg"
+          alt="A dark, three-pointed clay sculpture and its shadow against a white wall"
+          x={-4} y={-3.75} width={636} height={371}
+        />
+      </div>
 
       <Caption title="Untitled" medium="Pit-fired clay" year="2018" x={396} y={510} width={216} align="center" />
     </>

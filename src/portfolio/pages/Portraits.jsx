@@ -1,12 +1,13 @@
 import Caption from "@/portfolio/components/Caption";
 
 // Crop coordinates are in pixels on the original 1200 × 1600 sketchbook photos.
-function Portrait({ file, alt, x, y, width, height, rotate }) {
+function Portrait({ file, alt, x, y, width, height, rotate, bottomMargin = 0 }) {
+  const src = `/portfolio/portraits/${file}.jpg`;
   return (
     <div className="relative h-full overflow-hidden" style={{ aspectRatio: width / height }}>
       <img
         className="absolute max-w-none"
-        src={`/portfolio/portraits/${file}.jpg`}
+        src={src}
         alt={alt}
         style={{
           width: `${(1200 / width) * 100}%`,
@@ -15,6 +16,20 @@ function Portrait({ file, alt, x, y, width, height, rotate }) {
           rotate,
         }}
       />
+
+      {/* Use blank paper from below the handwriting for the lower margin. */}
+      {bottomMargin > 0 && (
+        <span
+          aria-hidden="true"
+          className="absolute inset-x-0 bottom-0"
+          style={{
+            height: `${(bottomMargin / height) * 100}%`,
+            backgroundImage: `url(${src})`,
+            backgroundSize: "173% auto",
+            backgroundPosition: "76% 93%",
+          }}
+        />
+      )}
     </div>
   );
 }
@@ -26,7 +41,8 @@ export default function Portraits() {
         <Portrait
           file="self-portrait-mirror"
           alt="Mirror portrait drawn in a narrow rectangular frame"
-          x={288} y={109} width={724} height={1207}
+          x={243} y={78} width={812} height={1288}
+          bottomMargin={51}
           rotate="0.5deg"
         />
 
