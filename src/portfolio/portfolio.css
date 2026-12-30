@@ -117,6 +117,17 @@
   margin-bottom: 0.2in;
 }
 
+.clay-frame {
+  position: absolute;
+  inset: 123.5pt 189.25pt;
+  overflow: hidden;
+  border: 1px solid var(--portfolio-gray);
+}
+
+.clay-frame img {
+  max-width: none;
+}
+
 .project-caption {
   margin-top: auto;
   max-width: 4in;
