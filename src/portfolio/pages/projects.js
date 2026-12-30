@@ -1,8 +1,18 @@
 import DomesticSpaces from "@/portfolio/pages/DomesticSpaces";
 import { Assembly, JointStudies } from "@/portfolio/pages/HoneycombForest";
+import Photography from "@/portfolio/pages/Photography";
 import Portraits from "@/portfolio/pages/Portraits";
 import Rooftop from "@/portfolio/pages/Rooftop";
-import { Bronze, Clay, Film, FiveFold, MatterCover, MatterSpreads, Multiples, Posters } from "@/portfolio/pages/Selections";
+import {
+  Bronze,
+  Clay,
+  Film,
+  FiveFold,
+  MatterCover,
+  MatterSpreads,
+  Multiples,
+  Posters,
+} from "@/portfolio/pages/Selections";
 
 const commonLitLocation = "Washington, DC / Seattle, WA";
 
@@ -13,34 +23,55 @@ export default [
   },
   {
     section: "Photography",
-    pages: [{ layout: Film }, { layout: Multiples }],
+    pages: [{ layout: Film }, { layout: Photography }, { layout: Multiples }],
   },
   {
-    section: "Drawing & Painting",
-    pages: [{ layout: Portraits }, { layout: Rooftop }],
+    section: "Drawing",
+    pages: [{ layout: Portraits }],
+  },
+  {
+    section: "Painting",
+    pages: [{ layout: Rooftop }],
   },
   {
     section: "Art in Odd Places",
-    pages: [{ layout: MatterCover }, { layout: MatterSpreads }, { layout: Posters }],
+    pages: [
+      { layout: MatterCover },
+      { layout: MatterSpreads },
+      { layout: Posters },
+    ],
   },
   {
     section: "CommonLit",
     pages: [
-      { title: "Read Aloud for Assessments", medium: "Interaction flow", location: commonLitLocation },
-      { title: "Read Aloud for Assessments", medium: "Interface studies", location: commonLitLocation },
-      { title: "Assessment Redesign", medium: "Data model", location: commonLitLocation },
-      { title: "Assessment Redesign", medium: "Interface studies", location: commonLitLocation },
+      {
+        title: "Platform Redesign",
+        medium: "Design System",
+        location: commonLitLocation,
+      },
+      {
+        title: "Platform Redesign (continued)",
+        medium: "New Student Experience",
+        location: commonLitLocation,
+      },
+      {
+        title: "Assessment Read Aloud Tool",
+        medium: "Design Iterations",
+        location: commonLitLocation,
+      },
+      {
+        title: "Assessment Read Aloud Tool (continued)",
+        medium: "Accessibility",
+        location: commonLitLocation,
+      },
     ],
   },
   {
-    section: "Honeycomb Forest",
-    pages: [
-      { layout: JointStudies, showHeading: true },
-      { layout: Assembly, showHeading: true },
-    ],
+    section: "Honeycomb Project",
+    pages: [{ layout: JointStudies }, { layout: Assembly }],
   },
   {
     section: "Domestic Spaces",
-    pages: [{ layout: DomesticSpaces, showHeading: true }],
+    pages: [{ layout: DomesticSpaces }],
   },
 ];

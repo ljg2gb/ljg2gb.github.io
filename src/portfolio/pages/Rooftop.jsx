@@ -9,7 +9,12 @@ export default function Rooftop() {
       />
 
       <figcaption className="mt-5">
-        <Caption title="Rooftop" medium="Watercolor" location="La Línea, Andalucía, Spain" />
+        <Caption
+          title="Laundry day in La Línea"
+          medium="Watercolor"
+          location="Andalucía, Spain"
+          year="2019"
+        />
       </figcaption>
     </figure>
   );

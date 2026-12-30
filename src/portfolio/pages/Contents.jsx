@@ -1,25 +1,27 @@
-export default function Contents({ pages, onSelect }) {
+export default function Contents({ projects, onSelect }) {
+  let lastPage = 0;
+
   return (
     <nav className="portfolio-contents" aria-label="Portfolio contents">
       <h2>Contents</h2>
 
       <ol>
-        {pages.map(({ section }, index) => {
-          if (section === pages[index - 1]?.section) return null;
-          const number = index + 1;
+        {projects.map(({ section, pages }) => {
+          const start = lastPage + 1;
+          lastPage += pages.length;
 
           return (
             <li key={section}>
               <a
-                href={`#project-${number}`}
+                href={`#project-${start}`}
                 onClick={(event) => {
                   event.preventDefault();
-                  onSelect(number);
+                  onSelect(start);
                 }}
               >
                 <span>{section}</span>
 
-                <span>{number}</span>
+                <span>{start === lastPage ? start : `${start}–${lastPage}`}</span>
               </a>
             </li>
           );
