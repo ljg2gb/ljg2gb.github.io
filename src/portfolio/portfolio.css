@@ -73,19 +73,8 @@
 }
 
 .portfolio-cover p,
-.portfolio-page h2,
-.selection-label {
+.portfolio-page h2 {
   font: italic 26pt/1.2 var(--portfolio-serif);
-}
-
-.selection-label {
-  position: absolute;
-  left: 0;
-  top: 64pt;
-  padding: 0 14pt 0 36pt;
-  line-height: 30pt;
-  color: white;
-  background: var(--portfolio-gold);
 }
 
 .portfolio-contents {

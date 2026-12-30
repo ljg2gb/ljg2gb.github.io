@@ -12,9 +12,13 @@ export default function Project({ page, number }) {
       {Layout ? (
         <Layout />
       ) : (
-        <Caption title={page.title} medium={page.medium} year={page.year}>
-          {page.caption}
-        </Caption>
+        <div className="mt-auto grid auto-cols-fr grid-flow-col gap-8">
+          {(page.titles ?? [page.title]).map((title) => (
+            <Caption key={title} title={title} medium={page.medium} year={page.year}>
+              {page.caption}
+            </Caption>
+          ))}
+        </div>
       )}
     </section>
   );

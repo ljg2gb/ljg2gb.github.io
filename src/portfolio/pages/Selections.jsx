@@ -44,8 +44,6 @@ export function Clay() {
 export function Film() {
   return (
     <>
-      <p className="selection-label">Art</p>
-
       <Caption title="Black and White Photography" medium="Film, Adobe Lightroom" year="2015–2017" x={36} y={248} width={288}>
         A sample of photos shot around the U.S.
       </Caption>
@@ -82,8 +80,6 @@ const catalog = <><em>Art in Odd Places: Matter</em> Catalog</>;
 export function MatterCover() {
   return (
     <>
-      <p className="selection-label">Design</p>
-
       <Artwork file="matter-cover.jpg" alt="Wraparound catalog cover featuring Carolina Mayorga’s Pinkmentation on the UVA Lawn" x={277} y={80} width={695} height={456} />
 
       <Caption title={catalog} medium="Adobe InDesign" year="2018" x={36} y={337} width={216}>

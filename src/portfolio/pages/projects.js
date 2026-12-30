@@ -38,10 +38,6 @@ export default [
   },
   {
     section: "Domestic Spaces",
-    pages: [
-      { title: "314", medium: "Interior design" },
-      { title: "2444C", medium: "Interior design" },
-      { title: "3400", medium: "Interior design" },
-    ],
+    pages: [{ titles: ["314", "2444C", "3400"], medium: "Interior design" }],
   },
 ];
