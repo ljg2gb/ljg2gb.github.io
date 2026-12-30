@@ -1,5 +1,6 @@
 import DomesticSpaces from "@/portfolio/pages/DomesticSpaces";
 import { Assembly, JointStudies } from "@/portfolio/pages/HoneycombForest";
+import Photography from "@/portfolio/pages/Photography";
 import Portraits from "@/portfolio/pages/Portraits";
 import Rooftop from "@/portfolio/pages/Rooftop";
 import { Bronze, Clay, Film, FiveFold, MatterCover, MatterSpreads, Multiples, Posters } from "@/portfolio/pages/Selections";
@@ -13,7 +14,7 @@ export default [
   },
   {
     section: "Photography",
-    pages: [{ layout: Film }, { layout: Multiples }],
+    pages: [{ layout: Film }, { layout: Multiples }, { layout: Photography }],
   },
   {
     section: "Drawing & Painting",
