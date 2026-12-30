@@ -1,7 +1,7 @@
 import Caption from "@/portfolio/components/Caption";
 
 // Crop coordinates are in pixels on the original 1200 × 1600 sketchbook photos.
-function Portrait({ file, alt, x, y, width, height }) {
+function Portrait({ file, alt, x, y, width, height, rotate }) {
   return (
     <div className="relative h-full overflow-hidden" style={{ aspectRatio: width / height }}>
       <img
@@ -12,6 +12,7 @@ function Portrait({ file, alt, x, y, width, height }) {
           width: `${(1200 / width) * 100}%`,
           left: `${(-x / width) * 100}%`,
           top: `${(-y / height) * 100}%`,
+          rotate,
         }}
       />
     </div>
@@ -25,7 +26,8 @@ export default function Portraits() {
         <Portrait
           file="self-portrait-mirror"
           alt="Mirror portrait drawn in a narrow rectangular frame"
-          x={104} y={62} width={1044} height={1458}
+          x={288} y={109} width={724} height={1207}
+          rotate="0.5deg"
         />
 
         <Portrait
