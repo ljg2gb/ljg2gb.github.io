@@ -36,7 +36,7 @@ export function JointStudies() {
       </div>
 
       <figcaption className="mt-5">
-        <Caption title="Joint Studies" medium="Recycled cardboard">
+        <Caption title="Joint Studies" medium="Recycled cardboard" location="Charlottesville, VA">
           Undergraduate architecture studio, group project.
         </Caption>
       </figcaption>
@@ -77,7 +77,7 @@ export function Assembly() {
       </div>
 
       <figcaption className="mt-5">
-        <Caption title="Assembly and Installation" medium="Recycled cardboard">
+        <Caption title="Assembly and Installation" medium="Recycled cardboard" location="Charlottesville, VA">
           Undergraduate architecture studio, group project.
         </Caption>
       </figcaption>

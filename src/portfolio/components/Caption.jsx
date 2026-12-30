@@ -1,4 +1,5 @@
-export default function Caption({ title, medium, year, children, x, y, width, align }) {
+export default function Caption({ title, medium, location, year, children, x, y, width, align }) {
+  const placeAndYear = [location, year].filter(Boolean).join(" ");
   const position = x === undefined ? undefined : {
     position: "absolute",
     left: `${x}pt`,
@@ -13,7 +14,7 @@ export default function Caption({ title, medium, year, children, x, y, width, al
 
       <p>{medium}</p>
 
-      {year && <p className="italic">{year}</p>}
+      {placeAndYear && <p className="italic">{placeAndYear}</p>}
 
       {children && <p className="project-description">{children}</p>}
     </div>
