@@ -1,28 +1,13 @@
+import { Bronze, Clay, Film, FiveFold, MatterCover, MatterSpreads, Multiples, Posters } from "@/portfolio/pages/Selections";
+
 export default [
   {
     section: "Sculpture",
-    pages: [
-      {
-        title: "Five Fold",
-        medium: "Plaster",
-        year: "2018",
-        caption: "Chiseled from a block of poured plaster.",
-      },
-      {
-        title: "Put It in Your Pocket",
-        medium: "Bronze casting",
-        year: "2018",
-        caption: "The bronze retains the fingerprints left in the wax.",
-      },
-      { title: "Untitled", medium: "Pit-fired clay", year: "2018" },
-    ],
+    pages: [{ layout: FiveFold }, { layout: Bronze }, { layout: Clay }],
   },
   {
     section: "Photography",
-    pages: [
-      { title: "Black and White Photography", medium: "Film", year: "2015–2017" },
-      { title: "Multiples", medium: "Digital photography", year: "2016", caption: "A series of layered self-portraits." },
-    ],
+    pages: [{ layout: Film }, { layout: Multiples }],
   },
   {
     section: "Drawing & Painting",
@@ -33,11 +18,7 @@ export default [
   },
   {
     section: "Art in Odd Places",
-    pages: [
-      { title: "Matter", medium: "Visual identity and event poster", year: "2018" },
-      { title: "Ed Woodham Artist Talk", medium: "Poster", year: "2018" },
-      { title: "Matter, Charlottesville", medium: "Exhibition catalog", year: "2018" },
-    ],
+    pages: [{ layout: MatterCover }, { layout: MatterSpreads }, { layout: Posters }],
   },
   {
     section: "CommonLit",

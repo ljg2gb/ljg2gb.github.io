@@ -1,19 +1,21 @@
+import Caption from "@/portfolio/components/Caption";
+
 export default function Project({ page, number }) {
+  const Layout = page.layout;
+
   return (
     <section className="portfolio-project">
       <span className="project-number">{number}</span>
 
-      <h2>{page.section}</h2>
+      <h2 className={Layout ? "sr-only" : undefined}>{page.section}</h2>
 
-      <div className="project-caption">
-        <h3>{page.title}</h3>
-
-        <p>{page.medium}</p>
-
-        {page.year && <p className="italic">{page.year}</p>}
-
-        {page.caption && <p className="project-description">{page.caption}</p>}
-      </div>
+      {Layout ? (
+        <Layout />
+      ) : (
+        <Caption title={page.title} medium={page.medium} year={page.year}>
+          {page.caption}
+        </Caption>
+      )}
     </section>
   );
 }
