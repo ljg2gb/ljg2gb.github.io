@@ -1,3 +1,5 @@
+import DomesticSpaces from "@/portfolio/pages/DomesticSpaces";
+import Portraits from "@/portfolio/pages/Portraits";
 import { Bronze, Clay, Film, FiveFold, MatterCover, MatterSpreads, Multiples, Posters } from "@/portfolio/pages/Selections";
 
 export default [
@@ -12,7 +14,7 @@ export default [
   {
     section: "Drawing & Painting",
     pages: [
-      { title: "Portrait Studies", medium: "Drawing" },
+      { layout: Portraits },
       { title: "Rooftop", medium: "Watercolor" },
     ],
   },
@@ -38,6 +40,6 @@ export default [
   },
   {
     section: "Domestic Spaces",
-    pages: [{ titles: ["314", "2444C", "3400"], medium: "Interior design" }],
+    pages: [{ layout: DomesticSpaces, showHeading: true }],
   },
 ];
