@@ -45,24 +45,32 @@ export default [
     section: "CommonLit",
     pages: [
       {
-        title: "Platform Redesign",
-        medium: "Design System",
+        title: "From Concept to Launch",
+        medium: "Engineering Across the Project Lifecycle",
         location: commonLitLocation,
+        caption:
+          "I help designers and product managers decide what to build. Once we agree on the scope, I divide the work among engineers and flag risks as we approach launch.",
       },
       {
-        title: "Platform Redesign (continued)",
-        medium: "New Student Experience",
+        title: "Working Backwards",
+        medium: "Assessment Redesign",
         location: commonLitLocation,
+        caption:
+          "Missing the assessment deadline meant waiting a year. As lead engineer, I worked back from that date with the team to decide which parts of the new design system to build first.",
       },
       {
-        title: "Assessment Read Aloud Tool",
-        medium: "Design Iterations",
+        title: "Building for Reuse",
+        medium: "The CommonLit Design System",
         location: commonLitLocation,
+        caption:
+          "I led development of reusable components and worked with designers on two layouts. The side navigation we built still guides teachers through CommonLit.",
       },
       {
-        title: "Assessment Read Aloud Tool (continued)",
-        medium: "Accessibility",
+        title: "Designing for Access",
+        medium: "Assessment Read Aloud and Accessibility",
         location: commonLitLocation,
+        caption:
+          "I work with designers to spot accessibility barriers and suggest changes to individual components. I also led development of a read-aloud tool for students with individualized education programs.",
       },
     ],
   },
